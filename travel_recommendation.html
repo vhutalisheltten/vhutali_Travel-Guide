@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curated travel recommendations for beaches, temples, and countries.">
+  <title>Roamwise Travel Recommendations</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+  <script src="travel_recommendation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Roamwise home"><span>R</span> Roamwise</a>
+    <nav aria-label="Main navigation">
+      <a class="active" id="home" href="index.html" aria-label="Home">Home</a>
+      <a id="about" href="about_us.html" aria-label="About Us">About Us</a>
+      <a id="contact" href="contact_us.html" aria-label="Contact Us">Contact Us</a>
+    </nav>
+    <form class="search-bar" id="searchForm" role="search">
+      <label class="sr-only" for="searchInput">Search recommendations</label>
+      <input id="searchInput" type="search" placeholder="Try beaches, temples, or countries">
+      <button class="button button-primary" id="searchButton" type="submit">Search</button>
+      <button class="button button-ghost" id="clearButton" type="button">Clear</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Go beyond the postcard</p>
+        <h1>Find a place that changes your perspective.</h1>
+        <p>Explore handpicked coastlines, sacred landmarks, and unforgettable countries. Your next story starts with one search.</p>
+        <a class="button button-primary hero-button" href="#recommendations">Explore now</a>
+      </div>
+      <div class="hero-note">
+        <span>Featured journey</span>
+        <strong>Kyoto after the rain</strong>
+        <small>Quiet lanes, lantern light, and centuries of craft.</small>
+      </div>
+    </section>
+
+    <section class="recommendations-section" id="recommendations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Curated for you</p>
+          <h2 id="resultsTitle">Start your discovery</h2>
+        </div>
+        <p id="resultsSummary">Search for beaches, temples, or countries to see recommendations.</p>
+      </div>
+      <div class="results-grid" id="results" aria-live="polite">
+        <article class="empty-state">
+          <span>01</span>
+          <h3>Beaches</h3>
+          <p>Find clear water, dramatic coves, and unhurried island days.</p>
+        </article>
+        <article class="empty-state">
+          <span>02</span>
+          <h3>Temples</h3>
+          <p>Step into places shaped by devotion, art, and living history.</p>
+        </article>
+        <article class="empty-state">
+          <span>03</span>
+          <h3>Countries</h3>
+          <p>Discover cultures, flavors, and landscapes worth crossing oceans for.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer><strong>Roamwise</strong><span>Travel thoughtfully. Return differently.</span><span>&copy; 2026</span></footer>
+</body>
+</html>

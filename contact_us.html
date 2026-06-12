@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Roamwise</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body class="inner-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>R</span> Roamwise</a>
+    <nav aria-label="Main navigation">
+      <a id="home" href="index.html" aria-label="Home">Home</a>
+      <a id="about" href="about_us.html" aria-label="About Us">About Us</a>
+      <a class="active" id="contact" href="contact_us.html" aria-label="Contact Us">Contact Us</a>
+    </nav>
+  </header>
+  <main class="contact-layout">
+    <section class="contact-copy">
+      <p class="eyebrow">Contact us</p>
+      <h1>Tell us where your imagination is headed.</h1>
+      <p>Questions, ideas, or a dream trip taking shape? Send us a note and our travel team will get back to you.</p>
+      <div class="contact-detail"><span>Email</span><strong>hello@roamwise.example</strong></div>
+      <div class="contact-detail"><span>Studio hours</span><strong>Monday–Friday, 09:00–17:00</strong></div>
+    </section>
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required placeholder="Your name">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="7" required placeholder="Tell us about your travel plans"></textarea>
+      <button class="button button-primary" type="submit">Submit message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
+  </main>
+  <footer><strong>Roamwise</strong><span>Travel thoughtfully. Return differently.</span><span>&copy; 2026</span></footer>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("formStatus").textContent = "Thanks for reaching out. We will be in touch soon.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>

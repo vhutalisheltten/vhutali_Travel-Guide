@@ -1,0 +1,89 @@
+{
+  "beaches": [
+    {
+      "name": "Anse Source d'Argent",
+      "country": "Seychelles",
+      "category": "Beach",
+      "imageUrl": "images/seychelles.svg",
+      "description": "Rose-tinted granite, shallow turquoise water, and quiet coves make this La Digue shoreline unforgettable.",
+      "timeZone": "Indian/Mahe"
+    },
+    {
+      "name": "Navagio Bay",
+      "country": "Greece",
+      "category": "Beach",
+      "imageUrl": "images/greece.svg",
+      "description": "A bright ribbon of sand enclosed by soaring limestone cliffs on the island of Zakynthos.",
+      "timeZone": "Europe/Athens"
+    },
+    {
+      "name": "Whitehaven Beach",
+      "country": "Australia",
+      "category": "Beach",
+      "imageUrl": "images/australia.svg",
+      "description": "Silica-white sand and swirling aqua tides meet in the heart of the Whitsunday Islands.",
+      "timeZone": "Australia/Brisbane"
+    }
+  ],
+  "temples": [
+    {
+      "name": "Kinkaku-ji",
+      "country": "Japan",
+      "category": "Temple",
+      "imageUrl": "images/japan.svg",
+      "description": "Kyoto's Golden Pavilion reflects across a still garden pond, framed by pines and changing seasons.",
+      "timeZone": "Asia/Tokyo"
+    },
+    {
+      "name": "Wat Arun",
+      "country": "Thailand",
+      "category": "Temple",
+      "imageUrl": "images/thailand.svg",
+      "description": "The Temple of Dawn rises beside Bangkok's Chao Phraya River in porcelain-covered spires.",
+      "timeZone": "Asia/Bangkok"
+    },
+    {
+      "name": "Angkor Wat",
+      "country": "Cambodia",
+      "category": "Temple",
+      "imageUrl": "images/cambodia.svg",
+      "description": "A monumental Khmer temple complex where carved galleries and lotus towers greet the sunrise.",
+      "timeZone": "Asia/Phnom_Penh"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Portugal",
+      "cities": [
+        {
+          "name": "Lisbon",
+          "imageUrl": "images/portugal.svg",
+          "description": "Ride yellow trams between tiled facades, hilltop viewpoints, and the soulful sounds of fado.",
+          "timeZone": "Europe/Lisbon"
+        }
+      ]
+    },
+    {
+      "name": "Morocco",
+      "cities": [
+        {
+          "name": "Marrakech",
+          "imageUrl": "images/morocco.svg",
+          "description": "Lose track of time among spice-filled souks, peaceful riads, and gardens beneath the Atlas Mountains.",
+          "timeZone": "Africa/Casablanca"
+        }
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "cities": [
+        {
+          "name": "Queenstown",
+          "imageUrl": "images/new-zealand.svg",
+          "description": "A lakeside base for alpine trails, remarkable food, and adventures across the South Island.",
+          "timeZone": "Pacific/Auckland"
+        }
+      ]
+    }
+  ]
+}
